@@ -1,0 +1,11 @@
+{
+  "actor": "axlymxp/semrush-website-traffic-scraper",
+  "run_id": "xYya71bldT5m3HQRX",
+  "dataset_id": "fsKmLGU1XAjOGpWzz",
+  "run_url": "https://console.apify.com/actors/RCXn6cUI6Sg6fBZMD/runs/xYya71bldT5m3HQRX",
+  "downloaded_on": "2026-11-30",
+  "records": 196,
+  "sha256": "b3fc6f54f7cf08ede1cd584246e6b8fc31b520e58957f54f2581b65127821b23",
+  "export": "Apify Console / All fields / JSON",
+  "note": "Earlier UI counters lagged; exported JSON contains 196 distinct domains."
+}
